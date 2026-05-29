@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1780033800 source:d:\codeblocks\oop\lab4\cmatrix\cmatrix.cpp
+	"CMatrix.h"
+
+1780033938 d:\codeblocks\oop\lab4\cmatrix\cmatrix.h
+	<iostream>
+
+1780033938 source:d:\codeblocks\oop\lab4\cmatrix\main.cpp
+	<iostream>
+	"CMatrix.h"
+

@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1780032512 source:d:\codeblocks\oop\lab4\dathuc\dathuc.cpp
+	"DaThuc.h"
+
+1780032512 d:\codeblocks\oop\lab4\dathuc\dathuc.h
+	<iostream>
+
+1780032512 source:d:\codeblocks\oop\lab4\dathuc\main.cpp
+	<iostream>
+	"DaThuc.h"
+

@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1780027660 source:d:\codeblocks\oop\lab4\sophuc2\main.cpp
+	<iostream>
+	"SoPhuc.h"
+
+1780027738 d:\codeblocks\oop\lab4\sophuc2\sophuc.h
+	<iostream>
+
+1780027660 source:d:\codeblocks\oop\lab4\sophuc2\sophuc.cpp
+	"SoPhuc.h"
+

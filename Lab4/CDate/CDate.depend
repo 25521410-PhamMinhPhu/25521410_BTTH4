@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1780032025 source:d:\codeblocks\oop\lab4\cdate\cdate.cpp
+	"CDate.h"
+
+1780032025 d:\codeblocks\oop\lab4\cdate\cdate.h
+	<iostream>
+
+1780032025 source:d:\codeblocks\oop\lab4\cdate\main.cpp
+	<iostream>
+	"CDate.h"
+

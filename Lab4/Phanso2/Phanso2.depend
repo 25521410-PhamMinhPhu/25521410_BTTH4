@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1780029555 source:d:\codeblocks\oop\lab4\phanso2\main.cpp
+	<iostream>
+	"PhanSo.h"
+
+1780029555 d:\codeblocks\oop\lab4\phanso2\phanso.h
+	<iostream>
+
+1780029556 source:d:\codeblocks\oop\lab4\phanso2\phanso.cpp
+	"PhanSo.h"
+	<cmath>
+
